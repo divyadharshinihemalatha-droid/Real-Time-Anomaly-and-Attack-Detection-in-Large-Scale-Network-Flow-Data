@@ -1,4 +1,4 @@
-,Training_Median
+Feature,Training_Median
 src_port,33235.5
 dst_port,443.0
 flow_duration_us,19477.5
@@ -41,3 +41,5 @@ subflow_fwd_bytes,14134.5
 subflow_bwd_bytes,9660.0
 hour,14.0
 day_of_week,2.0
+protocol_TCP,1.0
+protocol_UDP,0.0
