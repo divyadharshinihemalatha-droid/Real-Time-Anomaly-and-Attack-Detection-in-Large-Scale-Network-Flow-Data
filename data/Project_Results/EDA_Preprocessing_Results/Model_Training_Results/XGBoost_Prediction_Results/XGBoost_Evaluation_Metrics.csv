@@ -1,0 +1,14 @@
+Metric,Value
+Total Testing Records,18113.0
+Correct Predictions,18104.0
+Incorrect Predictions,9.0
+Accuracy,0.9995031193065754
+Precision,0.9996038034865293
+Recall,0.9986146843459331
+F1-Score,0.9991089991089991
+ROC-AUC,0.999998227062661
+PR-AUC,0.9999954388731452
+True Negative,13058.0
+False Positive,2.0
+False Negative,7.0
+True Positive,5046.0

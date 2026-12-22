@@ -1,0 +1,16 @@
+Attack Category,Total Attack Records,XGBoost Detected,XGBoost Missed,XGBoost Detection Rate (%),Isolation Forest Detected,Isolation Forest Missed,Isolation Forest Detection Rate (%),Logistic Regression Detected,Logistic Regression Missed,Logistic Regression Detection Rate (%)
+Bot,389,389,0,100.0,389,0,100.0,389,0,100.0
+Cryptominer,99,99,0,100.0,99,0,100.0,64,35,64.64646464646465
+DDoS,865,865,0,100.0,865,0,100.0,865,0,100.0
+DoS GoldenEye,351,351,0,100.0,351,0,100.0,351,0,100.0
+DoS Hulk,570,570,0,100.0,570,0,100.0,569,1,99.82456140350877
+DoS Slowhttptest,167,167,0,100.0,167,0,100.0,167,0,100.0
+DoS Slowloris,155,155,0,100.0,155,0,100.0,155,0,100.0
+FTP-Patator,248,248,0,100.0,248,0,100.0,248,0,100.0
+Heartbleed,36,36,0,100.0,36,0,100.0,36,0,100.0
+Infiltration,78,71,7,91.02564102564102,77,1,98.71794871794873,21,57,26.923076923076923
+PortScan,1114,1114,0,100.0,1114,0,100.0,1114,0,100.0
+SSH-Patator,258,258,0,100.0,258,0,100.0,258,0,100.0
+Web Attack - Brute Force,327,327,0,100.0,327,0,100.0,327,0,100.0
+Web Attack - SQL Injection,161,161,0,100.0,161,0,100.0,119,42,73.91304347826086
+Web Attack - XSS,235,235,0,100.0,235,0,100.0,222,13,94.46808510638299
